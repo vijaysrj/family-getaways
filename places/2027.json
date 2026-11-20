@@ -1,0 +1,174 @@
+[
+ {
+  "id": "kabini",
+  "name": "Kabini and Nagarhole",
+  "kind": "india",
+  "region": "Karnataka",
+  "months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "cost": [
+   70,
+   140
+  ],
+  "days": 4,
+  "why": "Jeep and boat safaris for elephants, leopards and maybe a tiger, from a riverside lodge 6 hours' drive from Chennai"
+ },
+ {
+  "id": "vizag-araku",
+  "name": "Visakhapatnam and Araku Valley",
+  "kind": "india",
+  "region": "Andhra Pradesh",
+  "months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "cost": [
+   55,
+   90
+  ],
+  "days": 4,
+  "why": "Beaches, a real submarine museum, the glass-roof Vistadome train through 50+ tunnels and the Borra Caves"
+ },
+ {
+  "id": "kanyakumari-kovalam",
+  "name": "Kanyakumari and Kovalam",
+  "kind": "india",
+  "region": "Tamil Nadu and Kerala",
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "cost": [
+   45,
+   80
+  ],
+  "days": 4,
+  "why": "Sunrise at India's southern tip, the glass bridge to Thiruvalluvar statue, then calm Kovalam beach days"
+ },
+ {
+  "id": "puri-bhubaneswar",
+  "name": "Puri, Konark and Bhubaneswar",
+  "kind": "india",
+  "region": "Odisha",
+  "months": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "cost": [
+   55,
+   90
+  ],
+  "days": 4,
+  "why": "Konark's giant stone chariot wheels, Chilika lake dolphins, Nandankanan white tigers and Puri beach"
+ },
+ {
+  "id": "madurai-rameswaram",
+  "name": "Madurai and Rameswaram",
+  "kind": "india",
+  "region": "Tamil Nadu",
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "cost": [
+   35,
+   65
+  ],
+  "days": 4,
+  "why": "Train over the new Pamban sea bridge, the Dhanushkodi land's end, Kalam memorial and the Meenakshi temple"
+ },
+ {
+  "id": "gokarna-murudeshwar",
+  "name": "Gokarna and Murudeshwar",
+  "kind": "india",
+  "region": "Karnataka",
+  "months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "cost": [
+   50,
+   85
+  ],
+  "days": 4,
+  "why": "Quieter, cleaner beaches than Goa, the giant seaside Shiva statue and a boat trip to Netrani island for snorkelling"
+ },
+ {
+  "id": "hong-kong-macau",
+  "name": "Hong Kong and Macau",
+  "kind": "abroad",
+  "region": "China (SARs)",
+  "months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "cost": [
+   300,
+   450
+  ],
+  "days": 7,
+  "why": "Hong Kong Disneyland and Ocean Park, the Peak tram, Star Ferry and a day in Macau, all short and very safe",
+  "visa": "Hong Kong: free online Pre-arrival Registration, instant, valid 6 months for stays up to 14 days. Macau: visa-free for Indians (check before travel)."
+ },
+ {
+  "id": "bhutan",
+  "name": "Bhutan: Paro, Thimphu and Punakha",
+  "kind": "abroad",
+  "region": "Bhutan",
+  "months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "cost": [
+   150,
+   250
+  ],
+  "days": 7,
+  "why": "Calm, clean Himalayan kingdom with dzongs, suspension bridges and the Tiger's Nest; no visa and a low fee for Indians",
+  "visa": "No visa for Indians. Free entry permit at Paro airport or Phuentsholing with passport (or voter ID for adults; kids can use a birth certificate). SDF ₹1,200 per adult per night, ₹600 for ages 6–11, free under 6."
+ },
+ {
+  "id": "georgia",
+  "name": "Georgia: Tbilisi, Kazbegi and Batumi",
+  "kind": "abroad",
+  "region": "Caucasus",
+  "months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "cost": [
+   350,
+   500
+  ],
+  "days": 9,
+  "why": "Cable cars, mountain monasteries, a Black Sea beach town and great value food and stays in a new corner of the world",
+  "visa": "e-Visa online (about US$35 with fees, 5–7 working days). Visa-free if you hold a valid US, UK or Schengen visa. Travel insurance is mandatory from 2026."
+ }
+]
